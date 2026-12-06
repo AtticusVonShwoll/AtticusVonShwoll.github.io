@@ -1,6 +1,11 @@
 ﻿{
     "sets": [
         {
+            "set_code": "EYE",
+            "set_name": "Glimpse of the Multiverse",
+            "formats": "EDH"
+        },
+        {
             "set_code": "TBI",
             "set_name": "The Binding of Isaac",
             "formats": ""
