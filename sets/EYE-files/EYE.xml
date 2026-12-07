@@ -51,6 +51,7 @@
       </prop>
       <tablerow>1</tablerow>
       <related attach="transform">Caspien Vanderkuip</related>
+      <related>Nightliner</related>
     </card>
     <card>
       <name>Atticus Von Shwoll V2</name>
@@ -72,6 +73,7 @@
       </prop>
       <tablerow>2</tablerow>
       <related attach="transform">Atticus, Arcane Artist</related>
+      <related>Sketch Token</related>
     </card>
     <card>
       <name>Atticus, Arcane Artist</name>
@@ -1523,6 +1525,7 @@ When this Ignition enters or is defeated, create a 2/2 black and green Plant Zom
         <loyalty>3</loyalty>
       </prop>
       <tablerow>1</tablerow>
+      <landscapeOrientation>1</landscapeOrientation>
     </card>
     <card>
       <name>Jyr's Shattered Faith</name>
@@ -1542,6 +1545,7 @@ When this Ignition is defeated, exile up to one target enchantment.</text>
         <loyalty>4</loyalty>
       </prop>
       <tablerow>1</tablerow>
+      <landscapeOrientation>1</landscapeOrientation>
     </card>
     <card>
       <name>Caspien's Crash</name>
@@ -1561,6 +1565,7 @@ When this Ignition is defeated, destroy target artifact.</text>
         <loyalty>4</loyalty>
       </prop>
       <tablerow>1</tablerow>
+      <landscapeOrientation>1</landscapeOrientation>
     </card>
     <card>
       <name>Nightliner</name>
@@ -1692,6 +1697,7 @@ When this Ignition enters or is defeated, create a Treasure token and a 1/1 red 
         <loyalty>3</loyalty>
       </prop>
       <tablerow>1</tablerow>
+      <landscapeOrientation>1</landscapeOrientation>
     </card>
     <card>
       <name>Garden Set Ablaze</name>
@@ -1712,6 +1718,7 @@ creature token.</text>
         <loyalty>3</loyalty>
       </prop>
       <tablerow>1</tablerow>
+      <landscapeOrientation>1</landscapeOrientation>
     </card>
     <card>
       <name>Magehunted</name>
@@ -1731,6 +1738,7 @@ up to one target creature or planeswalker.</text>
         <loyalty>3</loyalty>
       </prop>
       <tablerow>1</tablerow>
+      <landscapeOrientation>1</landscapeOrientation>
     </card>
     <card>
       <name>Celebratory Surprise</name>
@@ -1750,6 +1758,7 @@ When this Ignition is defeated, exile target creature and create a Treasure toke
         <loyalty>6</loyalty>
       </prop>
       <tablerow>1</tablerow>
+      <landscapeOrientation>1</landscapeOrientation>
     </card>
     <card>
       <name>Gilded Wings</name>
@@ -1891,6 +1900,7 @@ from your graveyard to the battlefield.</text>
         <loyalty>5</loyalty>
       </prop>
       <tablerow>1</tablerow>
+      <landscapeOrientation>1</landscapeOrientation>
     </card>
     <card>
       <name>Apathy's Aftermath</name>
@@ -2365,6 +2375,7 @@ one target enchantment.</text>
         <loyalty>4</loyalty>
       </prop>
       <tablerow>1</tablerow>
+      <landscapeOrientation>1</landscapeOrientation>
     </card>
     <card>
       <name>Emerald of Power</name>
@@ -2643,6 +2654,7 @@ Zombies in addition to their other types."</text>
         <loyalty>6</loyalty>
       </prop>
       <tablerow>1</tablerow>
+      <landscapeOrientation>1</landscapeOrientation>
     </card>
     <card>
       <name>Hindsight Mystic</name>
@@ -2715,6 +2727,7 @@ create one or more Clue tokens, create that many Clue tokens plus one instead."<
         <loyalty>4</loyalty>
       </prop>
       <tablerow>1</tablerow>
+      <landscapeOrientation>1</landscapeOrientation>
     </card>
     <card>
       <name>Zekel, Lost Starchild</name>
@@ -2956,6 +2969,7 @@ When this Ignition is defeated, each player sacrifices a creature.</text>
         <loyalty>3</loyalty>
       </prop>
       <tablerow>1</tablerow>
+      <landscapeOrientation>1</landscapeOrientation>
     </card>
     <card>
       <name>Preyed Upon Faun</name>
@@ -2975,6 +2989,7 @@ When this Ignition is defeated, create three Food tokens.</text>
         <loyalty>4</loyalty>
       </prop>
       <tablerow>1</tablerow>
+      <landscapeOrientation>1</landscapeOrientation>
     </card>
     <card>
       <name>Healing Specialty</name>
@@ -3151,7 +3166,8 @@ When this Ignition enters, surveil 2, then draw a card.
 When this Ignition is defeated, you may exile another 
 noncreature, nonland card from a graveyard and copy it. You may cast 
 the copy without paying its mana cost.</text>
-      <set rarity="rare" picurl="https://AtticusVonShwoll.github.io/sets/EYE-files/img/140.png" num="42">EYE</set>
+      <set rarity="rare" picurl="https://AtticusVonShwoll.github.io/sets/EYE-files/img/140.png" num="42" uuid="9d7979bc-b108-4c44-b248-f82c755ef01b">EYE</set>
+      <set rarity="masterpiece" picurl="https://AtticusVonShwoll.github.io/sets/EYE-files/img/141.png" num="1" uuid="2397ed0e-5083-4633-93db-165c5911f84e">EYE</set>
       <prop>
         <layout>battle</layout>
         <side>front</side>
@@ -3164,27 +3180,7 @@ the copy without paying its mana cost.</text>
         <loyalty>5</loyalty>
       </prop>
       <tablerow>1</tablerow>
-    </card>
-    <card>
-      <name>Forbidden Knowledge</name>
-      <text>(Ignitions are protected by an opponent. When it's defeated, sacrifice it. When you do, the player who's turn it is may put two loyalty counters on a planeswalker or a creature of their choice's spark ignites.)
-When this Ignition enters, surveil 2, then draw a card.
-When this Ignition is defeated, you may exile another 
-noncreature, nonland card from a graveyard and copy it. You may cast 
-the copy without paying its mana cost.</text>
-      <set rarity="masterpiece" picurl="https://AtticusVonShwoll.github.io/sets/EYE-files/img/141.png" num="1">EYE</set>
-      <prop>
-        <layout>battle</layout>
-        <side>front</side>
-        <type>Signature Battle — Kepherox Viktor Ignition</type>
-        <maintype>Battle</maintype>
-        <manacost>1UU</manacost>
-        <cmc>3</cmc>
-        <colors>U</colors>
-        <coloridentity>U</coloridentity>
-        <loyalty>5</loyalty>
-      </prop>
-      <tablerow>1</tablerow>
+      <landscapeOrientation>1</landscapeOrientation>
     </card>
     <card>
       <name>Artistic Exchange</name>
@@ -4026,6 +4022,7 @@ When this Ignition enters or is defeated, create a colorless Equipment artifact 
         <loyalty>3</loyalty>
       </prop>
       <tablerow>1</tablerow>
+      <landscapeOrientation>1</landscapeOrientation>
     </card>
     <card>
       <name>Winning Streak</name>
@@ -4063,6 +4060,7 @@ you control and return them to the battlefield under its owners control.</text>
         <loyalty>4</loyalty>
       </prop>
       <tablerow>1</tablerow>
+      <landscapeOrientation>1</landscapeOrientation>
     </card>
     <card>
       <name>Goodberry Snacks</name>
@@ -4099,6 +4097,7 @@ When this Ignition is defeated, return target nonbattle card from your graveyard
         <loyalty>3</loyalty>
       </prop>
       <tablerow>1</tablerow>
+      <landscapeOrientation>1</landscapeOrientation>
     </card>
     <card>
       <name>Arcane Armaments</name>
