@@ -2330,8 +2330,8 @@ Sacrifice a land, remove three mining counters from this enchantment: Draw a car
         <side>front</side>
         <type>Enchantment</type>
         <maintype>Enchantment</maintype>
-        <manacost>2RR</manacost>
-        <cmc>4</cmc>
+        <manacost>1RR</manacost>
+        <cmc>3</cmc>
         <colors>R</colors>
         <coloridentity>R</coloridentity>
       </prop>

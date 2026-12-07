@@ -1137,7 +1137,7 @@
 		{
 			"name": "Excessive Mining",
 			"rarity": "rare",
-			"mana_cost": "{2}{R}{R}",
+			"mana_cost": "{1}{R}{R}",
 			"type": "Enchantment",
 			"collector_number": "96",
 			"image_uris": {

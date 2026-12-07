@@ -2336,7 +2336,7 @@
             "type": "Enchantment",
             "number": 96,
             "color_identity": "R",
-            "cost": "{2}{R}{R}",
+            "cost": "{1}{R}{R}",
             "rules_text": "Tap an untapped land and creature you control: Put a mining counter on this enchantment and create a Treasure token.\nSacrifice a land, remove three mining counters from this enchantment: Draw a card.",
             "flavor_text": "[i][/i]",
             "pt": "",
